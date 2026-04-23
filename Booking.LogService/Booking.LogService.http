@@ -1,0 +1,6 @@
+@Booking.LogService_HostAddress = http://localhost:5148
+
+GET {{Booking.LogService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
